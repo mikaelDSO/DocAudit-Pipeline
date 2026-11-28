@@ -1,0 +1,1 @@
+﻿# Nenhuma dependência externa obrigatória para o núcleo base (Python 3.9+)
